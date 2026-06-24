@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: loving-gopal-60bda9ec27-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: loving-gopal-60bda9ec27
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
